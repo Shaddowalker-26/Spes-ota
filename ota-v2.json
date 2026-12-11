@@ -1,13 +1,13 @@
 [
   {
-    "datetime": 1796155612,
+    "datetime": 1796947702,
     "files": [
       {
-        "filename": "lineage-24.0-20261201-UNOFFICIAL-spes.zip",
+        "filename": "lineage-24.0-20261211-UNOFFICIAL-spes.zip",
         "os_sdk_level": 37,
-        "sha256": "fbd06fdbde673a91a3b7b038479c8be4e9d3d227d513dda9976362a0bb08c7ae",
-        "size": 1292270267,
-        "url": "https://github.com/Shaddowalker-26/spes-ota/releases/download/lineage-24.0-20261201-UNOFFICIAL-spes/lineage-24.0-20261201-UNOFFICIAL-spes.zip"
+        "sha256": "5e97370a5dc4f89fbfd5cae820fe98bf854eccc1ffe2744350cb0b3213ad314e",
+        "size": 1292267138,
+        "url": "https://github.com/Shaddowalker-26/spes-ota/releases/download/lineage-24.0-20261211-UNOFFICIAL-spes/lineage-24.0-20261211-UNOFFICIAL-spes.zip"
       }
     ],
     "type": "UNOFFICIAL",
